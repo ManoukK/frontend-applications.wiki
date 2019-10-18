@@ -52,3 +52,22 @@
 ### Wat ging moeilijk?
 - Ik liep vast dat mijn localhost een error aangaf en niks meer liet zien. Dit kwam omdat ik niet wist dat ik de server moest opstarten
 - Ik vond het eerst nog een beetje lastig te begrijpen hoe Vue werkt maar door alle stappen een aantal keer te volgen van het artikel https://medium.com/js-dojo/getting-started-with-vuejs-for-web-and-native-285dc64f0f0d werd het steeds duidelijker. En door te vragen kwam ik ook heel erg ver
+- Ik krijg een error in mijn localhost. Het laat mijn html niet meer zien maar wel de query die ik in de console heb gezet. Dit hoop ik morgen op te lossen maar ik denk dat het wel een lastig probleem is. 
+
+# Vrijdag 18/10/19
+### Wat waren mijn stappen vandaag?
+- De error is opgelost. Ik wist niet dat je in de script tag ook een export default moest hebben met daarin een mounted. Dit had ik eerst niet. Na veel mensen vragen kwam ik er achter wat het probleem was
+- Ik heb mijn logboek verbeterd. Het is nu uitgebreider en weet van mezelf ook wat ik er in moet zetten. 
+- Ik heb mijn Github nu goed gelinkt. Eerst had ik het handmatig gedaan maar uiteindelijk is het me gelukt om het via de desktop van Github voor elkaar te krijgen. 
+
+### Wat ging goed?
+- De error is opgelost!
+- Logboek is nu veel uitgebreider 
+- Voortgangsgesprek met Laurens ging goed
+- Github is goed gelinkt en ik kan nu via de desktop naar de master committen
+
+### Wat ging moeilijk?
+- Het is voor mij nu nog een beetje blurry wat ik nu moet doen (in de vakantie). Ik wil dit voor mezelf nog even op een rijtje zetten aan de hand van de rubriek en de lijst met linkjes die Laurens nog gaat delen. 
+- De error fixen was lastig. Ik wist echt niet wat er aan de hand was en begrijp nu nog steeds ook niet echt waarom dit de oplossing is. Ik vind Javascript nog wel heel lastig waardoor dit ook moeilijk binnen komt. 
+- In de vakantie wil ik ook een readme maken. Ik weet nog niet wat daar allemaal in moet om een goede readme te hebben dus in slack wil ik nog vragen wat anderen in hun readme hebben. 
+
