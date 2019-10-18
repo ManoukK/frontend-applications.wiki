@@ -71,3 +71,8 @@
 - De error fixen was lastig. Ik wist echt niet wat er aan de hand was en begrijp nu nog steeds ook niet echt waarom dit de oplossing is. Ik vind Javascript nog wel heel lastig waardoor dit ook moeilijk binnen komt. 
 - In de vakantie wil ik ook een readme maken. Ik weet nog niet wat daar allemaal in moet om een goede readme te hebben dus in slack wil ik nog vragen wat anderen in hun readme hebben. 
 
+# Wat wil ik in de vakantie doen
+- README schrijven
+- De stappen volgen die Laurens heeft gevolgd https://github.com/Razpudding/dynamic-dashboard
+- In sparql een betere query schrijven (nice to have, als het niet lukt is het niet erg want ik heb er al 1)
+- Rubrik lezen en pijlen waar ik ben en wat ik nog moet doen.
