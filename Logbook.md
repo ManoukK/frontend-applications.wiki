@@ -39,3 +39,16 @@
 - Dingen ophalen in sparql gaat nog wel lastig, vooral omdat ik maar 6 resultaten kreeg. Ik denk dat dit een moeilijk punt word als ik hiermee verder ga. Ik weet wel al wat ik moet doen (alle termen die onder Afrika en sieraden vallen ook mee geven in sparql) 
 - Ik moet mijn concept nog in detail uitwerken. Wat wil ik opvragen? Hoeveel filters/stappen heb ik nodig? Hoeveel resultaten krijg ik daadwerkelijk (te zien via de collectie site)
 
+# Donderdag 16/10/19
+### Wat waren mijn stappen vandaag?
+- Ik heb opnieuw deze site gevolgd en het werd mij al veel duidelijker https://medium.com/js-dojo/getting-started-with-vuejs-for-web-and-native-285dc64f0f0d
+- Ik heb een aantal van deze filmpjes gekeken https://www.youtube.com/playlist?list=PL55RiY5tL51p-YU-Uw90qQH419BM4Iz07 bijvoorbeeld de 2 over componenten, over .vue files, over hoe je een project opstart.  
+
+### Wat ging goed?
+- Ik weet nu dat ik elke keer de localhost server moet runnen om iets te kunnen zien. 
+- Ik heb geleerd hoe Vue in elkaar zit met componenten en wat er in een component moet staan. Het is mij ook gelukt om een component te linken aan de app.vue
+- Ik heb geleerd dat je in een component een template hebt waar je eerst nog een div in moet zetten voordat je html kan schrijven. 
+
+### Wat ging moeilijk?
+- Ik liep vast dat mijn localhost een error aangaf en niks meer liet zien. Dit kwam omdat ik niet wist dat ik de server moest opstarten
+- Ik vond het eerst nog een beetje lastig te begrijpen hoe Vue werkt maar door alle stappen een aantal keer te volgen van het artikel https://medium.com/js-dojo/getting-started-with-vuejs-for-web-and-native-285dc64f0f0d werd het steeds duidelijker. En door te vragen kwam ik ook heel erg ver
