@@ -76,3 +76,22 @@
 - De stappen volgen die Laurens heeft gevolgd https://github.com/Razpudding/dynamic-dashboard
 - In sparql een betere query schrijven (nice to have, als het niet lukt is het niet erg want ik heb er al 1)
 - Rubrik lezen en pijlen waar ik ben en wat ik nog moet doen.
+
+# Dinsdag 22/10/19
+### Wat waren mijn stappen vandaag?
+- Ik wilde kijken hoe ik mijn resultaten in mijn html kon zetten. Ik heb naar de code van Kim gekeken (https://github.com/kimgarrard/frontend-applications) maar het lukte niet. 
+### Wat ging goed?
+- Eigenlijk niks
+### Wat ging moeilijk?
+- Het lukte niet om mijn code zichtbaar te maken op mijn html pagina
+- Ik begreep ook niet echt hoe de code van Kim werkte dus ik heb het even laten zitten
+
+# Vrijdag 25/10/19
+### Wat waren mijn stappen vandaag?
+- Ik heb weer gekeken naar de code van Kim zoals op dinsdag en had nu per lijn gekeken wat zij had en vulde dat met mijn eigen query en componenten in. 
+- 
+(stappen die ik heb gevolgd, filmpjes die ik heb gekeken, artikelen die ik heb gelezen)
+### Wat ging goed?
+(lijstje wat lukte)
+### Wat ging moeilijk?
+(lijstje wat niet lukte)
