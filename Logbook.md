@@ -1,7 +1,7 @@
-# Dag dd/10/19
-##### Wat waren mijn stappen vandaag?
+## Dag dd/10/19
+#### Wat waren mijn stappen vandaag?
 (stappen die ik heb gevolgd, filmpjes die ik heb gekeken, artikelen die ik heb gelezen)
-##### Wat ging goed?
+### Wat ging goed?
 (lijstje wat lukte)
 ##### Wat ging moeilijk?
 (lijstje wat niet lukte)
