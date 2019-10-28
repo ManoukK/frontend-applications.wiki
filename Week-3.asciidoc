@@ -10,13 +10,12 @@
 #### Wat waren mijn stappen vandaag?
 - Mijn probleem was nu dat ik geen resultaten uit mijn query kwamen. Ik ging testen of het lag aan mijn query door het in sparql te runnen en in de codepen https://codepen.io/Razpudding/pen/LKMbwZ?editors=1111 Hier kreeg ik wel resultaten dus het lag aan was anders. Ik testte het ook met de query van Kim en dit gaf ook resultaat in mijn console. Laurens dacht dat het lag aan het feit dat ik 2 componenten had die prima samen gevoegd konden worden. Ik had namelijk de query en html code gescheiden van elkaar. Dit loste niet mijn probleem op maar het is voor mij nu wel duidelijker hoe de code werkt. 
 Uiteindelijk heeft Wessel mij heel goed geholpen en lag het aan de this in mijn fetch. De oplossing die werkte was een var aanmaken met this erin. 
-- 
+- Toen liep ik tegen het volgende probleem aan en dat was dat mijn opgehaalde titels niet in een article, h2 kwamen te staan. Laurens had al snel het antwoord voor dit probleem en dat was dat ik in mijn query niks doe met een title. Toen ik placeName er in zette deed alles het wel. 
 
 #### Wat ging goed?
 - Foutmelding opgelost. Ik heb weer resultaten uit mijn query
+- Ik heb nu op mijn html een lijst van plaatsnamen (deze moet ik omzetten naar titels en foto's)
 
 #### Wat ging moeilijk?
 - Wessel, ik en uiteindelijk ook Laurens hebben lang gekeken naar wat het probleem was. Uiteindelijk was het dus de this. 
-
-
-- Ik gebruikte mijn eigen endpoint alleen blijkbaar had ik die niet goed gelinkt waardoor mijn query dus niks kon ophalen. Nu krijg ik wel een array met resultaten. 
+- Ook iets wat niet goed ging tussen door was dat ik mijn endpoint verkeerd had gelinkt. Dit doet het nu wel. 
