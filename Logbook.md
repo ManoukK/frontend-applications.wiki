@@ -95,3 +95,9 @@
 (lijstje wat lukte)
 ### Wat ging moeilijk?
 (lijstje wat niet lukte)
+
+
+samenvatting
+- kreeg geen resultaten vanuit mijn query (geprobeerd op te lossen door: in sparql kreeg ik resultaat, in codepen en met een query van Kim) Laurens dacht dat het probleem lag aan dat ik 2 componenten had, 1 voor html en 1 voor mijn query alleen en dat je het beste 1 component kan hebben met beide erin. dit heb ik gedaan en het was niet de oplossing maar ik heb het wel zo gelaten omdat het voor mij makkelijker werkt. 
+
+- Ik gebruikte mijn eigen endpoint alleen blijkbaar had ik die niet goed gelinkt waardoor mijn query dus niks kon ophalen. Nu krijg ik wel een array met resultaten. 
