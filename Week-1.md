@@ -20,7 +20,7 @@
 - Ik heb geleerd hoe de terminal werkt en hoe je daar ongeveer in kan navigeren (ls, cd, node -v, Vue --version ect.) 
 
 #### Wat ging moeilijk?
-- Het installeren van Vue. Ik heb het op de verkeerde plekken geïnstalleerd 
+- Het installeren van Vue. Ik heb het op de verkeerde plekken geïnstalleerd. Ik had het op mijn centrale computer geïnstalleerd terwijl je het in het mapje moet installeren waar je in gaat werken. 
 - Ik weet nog niet hoe Vue werkt en wat ik er mee kan
 
 ## Woensdag 15/10/19
@@ -33,20 +33,20 @@
 
 #### Wat ging goed?
 - Mijn idee in grote lijnen is goed en kan er veel mee
-- Sparql in de les ging goed. Het is mij gelukt om alle sieraden uit Afrika op te vragen. Dit zijn er wel maar 6
+- Sparql in de les ging goed. Het is mij gelukt om alle sieraden uit Afrika op te vragen. Deze sparql ga ik gebruiken in mijn vue. 
 
 #### Wat ging moeilijk?
-- Dingen ophalen in sparql gaat nog wel lastig, vooral omdat ik maar 6 resultaten kreeg. Ik denk dat dit een moeilijk punt word als ik hiermee verder ga. Ik weet wel al wat ik moet doen (alle termen die onder Afrika en sieraden vallen ook mee geven in sparql) 
-- Ik moet mijn concept nog in detail uitwerken. Wat wil ik opvragen? Hoeveel filters/stappen heb ik nodig? Hoeveel resultaten krijg ik daadwerkelijk (te zien via de collectie site)
+- Dingen ophalen in sparql gaat nog wel lastig. Wat ik lastig vind is een goede, uitgebreide sparql scrhijven. Hier wil ik nog wel een keer op focussen maar ik kreeg van Laurens te horen dat het geen "leerdoel" is dus voor nu laat ik het even los. 
+- Ik moet mijn concept nog in detail uitwerken. Wat wil ik opvragen? Hoeveel filters/stappen heb ik nodig? Hoeveel resultaten krijg ik daadwerkelijk (te zien via de collectie site). Maar eerst wil ik de basis maken met mijn vue. 
 
 ## Donderdag 16/10/19
 #### Wat waren mijn stappen vandaag?
-- Ik heb opnieuw deze site gevolgd en het werd mij al veel duidelijker https://medium.com/js-dojo/getting-started-with-vuejs-for-web-and-native-285dc64f0f0d
-- Ik heb een aantal van deze filmpjes gekeken https://www.youtube.com/playlist?list=PL55RiY5tL51p-YU-Uw90qQH419BM4Iz07 bijvoorbeeld de 2 over componenten, over .vue files, over hoe je een project opstart.  
+- Ik heb opnieuw deze site gevolgd en het werd mij al veel duidelijker https://medium.com/js-dojo/getting-started-with-vuejs-for-web-and-native-285dc64f0f0d Ik weet nu hoe vue werkt met zijn componenten en hoe dat allemaal is opgebouwd. 
+- Ik heb een aantal van deze filmpjes gekeken https://www.youtube.com/playlist?list=PL55RiY5tL51p-YU-Uw90qQH419BM4Iz07 bijvoorbeeld de 2 over componenten, over .vue files, over hoe je een project opstart. Eerlijk gezegd hebben deze filmpjes mij niet zo geholpen.
 
 #### Wat ging goed?
-- Ik weet nu dat ik elke keer de localhost server moet runnen om iets te kunnen zien. 
-- Ik heb geleerd hoe Vue in elkaar zit met componenten en wat er in een component moet staan. Het is mij ook gelukt om een component te linken aan de app.vue
+- Ik weet nu dat ik elke keer de localhost server moet runnen om iets te kunnen zien. Dit was mij eerst niet duidelijk waardoor ik een soort error kreeg op mijn localhost. 
+- Ik heb geleerd hoe Vue in elkaar zit met componenten en wat er in een component moet staan. Het is mij ook gelukt om een component te linken aan de app.vue (het is mij zelfs gelukt om 2 componenten te linken aan de app.vue :p ) 
 - Ik heb geleerd dat je in een component een template hebt waar je eerst nog een div in moet zetten voordat je html kan schrijven. 
 
 #### Wat ging moeilijk?
@@ -56,15 +56,15 @@
 
 ## Vrijdag 18/10/19
 #### Wat waren mijn stappen vandaag?
-- De error is opgelost. Ik wist niet dat je in de script tag ook een export default moest hebben met daarin een mounted. Dit had ik eerst niet. Na veel mensen vragen kwam ik er achter wat het probleem was
+- De error is opgelost. Ik wist niet dat je in de script tag ook een export default moest hebben met daarin een mounted. Dit had ik eerst niet (ik had eerst alles gewoon in script ingeplakt). Na Chris en Mohammad te vragen kwam ik er achter wat het probleem was. Uiteindelijk zag Laurens de fout. 
 - Ik heb mijn logboek verbeterd. Het is nu uitgebreider en weet van mezelf ook wat ik er in moet zetten. 
-- Ik heb mijn Github nu goed gelinkt. Eerst had ik het handmatig gedaan maar uiteindelijk is het me gelukt om het via de desktop van Github voor elkaar te krijgen. 
+- Ik heb mijn Github nu goed gelinkt. Eerst had ik het handmatig gedaan maar uiteindelijk is het me gelukt om het via de desktop van Github voor elkaar te krijgen. Hiervoor had ik een artikel gelezen, dat had mij niet geholpen ik snapte ineens hoe Github werkt doordat ik het vorig jaar bij blok web ook had gedaan. 
 
 #### Wat ging goed?
 - De error is opgelost!
 - Logboek is nu veel uitgebreider 
-- Voortgangsgesprek met Laurens ging goed
-- Github is goed gelinkt en ik kan nu via de desktop naar de master committen
+- Voortgangsgesprek met Laurens ging goed. Ik moet me niet te veel focussen op code omdat de documentatie ook mee telt!
+- Github is goed gelinkt en ik kan nu via de desktop naar de master committen. 
 
 #### Wat ging moeilijk?
 - Het is voor mij nu nog een beetje blurry wat ik nu moet doen (in de vakantie). Ik wil dit voor mezelf nog even op een rijtje zetten aan de hand van de rubriek en de lijst met linkjes die Laurens nog gaat delen. 
