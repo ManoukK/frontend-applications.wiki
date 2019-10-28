@@ -1,8 +1,10 @@
 ## Dinsdag 22/10/19
 #### Wat waren mijn stappen vandaag?
 - Ik wilde kijken hoe ik mijn resultaten in mijn html kon zetten. Ik heb naar de code van Kim gekeken (https://github.com/kimgarrard/frontend-applications) maar het lukte niet. 
+
 #### Wat ging goed?
 - Eigenlijk niks
+
 #### Wat ging moeilijk?
 - Het lukte niet om mijn code zichtbaar te maken op mijn html pagina
 - Ik begreep ook niet echt hoe de code van Kim werkte dus ik heb het even laten zitten
@@ -11,7 +13,9 @@
 #### Wat waren mijn stappen vandaag?
 - Ik heb weer gekeken naar de code van Kim zoals op dinsdag en had nu per lijn gekeken wat zij had en vulde dat met mijn eigen query en componenten in. 
 - Ik kreeg nu wel een array in mijn console en nog een paar errors. Deze errors wist ik niet op te lossen dus ik heb het gewoon zo gelaten. 
+
 #### Wat ging goed?
 - Ik heb nu een array in mijn console
+
 #### Wat ging moeilijk?
 - Er staan wel een paar errors die later een probleem kunnen zijn alleen nu wil ik het zo laten. Als ik weer op school ben kan ik makkelijker hulp vragen als het niet lukt. 
