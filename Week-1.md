@@ -1,11 +1,3 @@
-## Dag dd/10/19
-#### Wat waren mijn stappen vandaag?
-(stappen die ik heb gevolgd, filmpjes die ik heb gekeken, artikelen die ik heb gelezen)
-#### Wat ging goed?
-(lijstje wat lukte)
-#### Wat ging moeilijk?
-(lijstje wat niet lukte)
-
 ## Dinsdag 15/10/19
 #### Wat waren mijn stappen vandaag?
 - Concept verder uitgedacht via de databank van het tropen museum. https://collectie.wereldculturen.nl/
@@ -47,32 +39,4 @@
 #### Wat ging goed?
 - Ik weet nu dat ik elke keer de localhost server moet runnen om iets te kunnen zien. Dit was mij eerst niet duidelijk waardoor ik een soort error kreeg op mijn localhost. 
 - Ik heb geleerd hoe Vue in elkaar zit met componenten en wat er in een component moet staan. Het is mij ook gelukt om een component te linken aan de app.vue (het is mij zelfs gelukt om 2 componenten te linken aan de app.vue :p ) 
-- Ik heb geleerd dat je in een component een template hebt waar je eerst nog een div in moet zetten voordat je html kan schrijven. 
-
-#### Wat ging moeilijk?
-- Ik liep vast dat mijn localhost een error aangaf en niks meer liet zien. Dit kwam omdat ik niet wist dat ik de server moest opstarten
-- Ik vond het eerst nog een beetje lastig te begrijpen hoe Vue werkt maar door alle stappen een aantal keer te volgen van het artikel https://medium.com/js-dojo/getting-started-with-vuejs-for-web-and-native-285dc64f0f0d werd het steeds duidelijker. En door te vragen kwam ik ook heel erg ver
-- Ik krijg een error in mijn localhost. Het laat mijn html niet meer zien maar wel de query die ik in de console heb gezet. Dit hoop ik morgen op te lossen maar ik denk dat het wel een lastig probleem is. 
-
-## Vrijdag 18/10/19
-#### Wat waren mijn stappen vandaag?
-- De error is opgelost. Ik wist niet dat je in de script tag ook een export default moest hebben met daarin een mounted. Dit had ik eerst niet (ik had eerst alles gewoon in script ingeplakt). Na Chris en Mohammad te vragen kwam ik er achter wat het probleem was. Uiteindelijk zag Laurens de fout. 
-- Ik heb mijn logboek verbeterd. Het is nu uitgebreider en weet van mezelf ook wat ik er in moet zetten. 
-- Ik heb mijn Github nu goed gelinkt. Eerst had ik het handmatig gedaan maar uiteindelijk is het me gelukt om het via de desktop van Github voor elkaar te krijgen. Hiervoor had ik een artikel gelezen, dat had mij niet geholpen ik snapte ineens hoe Github werkt doordat ik het vorig jaar bij blok web ook had gedaan. 
-
-#### Wat ging goed?
-- De error is opgelost!
-- Logboek is nu veel uitgebreider 
-- Voortgangsgesprek met Laurens ging goed. Ik moet me niet te veel focussen op code omdat de documentatie ook mee telt!
-- Github is goed gelinkt en ik kan nu via de desktop naar de master committen. 
-
-#### Wat ging moeilijk?
-- Het is voor mij nu nog een beetje blurry wat ik nu moet doen (in de vakantie). Ik wil dit voor mezelf nog even op een rijtje zetten aan de hand van de rubriek en de lijst met linkjes die Laurens nog gaat delen. 
-- De error fixen was lastig. Ik wist echt niet wat er aan de hand was en begrijp nu nog steeds ook niet echt waarom dit de oplossing is. Ik vind Javascript nog wel heel lastig waardoor dit ook moeilijk binnen komt. 
-- In de vakantie wil ik ook een readme maken. Ik weet nog niet wat daar allemaal in moet om een goede readme te hebben dus in slack wil ik nog vragen wat anderen in hun readme hebben. 
-
-## Wat wil ik in de vakantie doen
-- README schrijven
-- De stappen volgen die Laurens heeft gevolgd https://github.com/Razpudding/dynamic-dashboard
-- In sparql een betere query schrijven (nice to have, als het niet lukt is het niet erg want ik heb er al 1)
-- Rubrik lezen en pijlen waar ik ben en wat ik nog moet doen.
+- Ik heb geleerd dat je in een component een template hebt waar je eerst nog een div in moet z
