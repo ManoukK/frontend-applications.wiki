@@ -39,4 +39,22 @@
 #### Wat ging goed?
 - Ik weet nu dat ik elke keer de localhost server moet runnen om iets te kunnen zien. Dit was mij eerst niet duidelijk waardoor ik een soort error kreeg op mijn localhost. 
 - Ik heb geleerd hoe Vue in elkaar zit met componenten en wat er in een component moet staan. Het is mij ook gelukt om een component te linken aan de app.vue (het is mij zelfs gelukt om 2 componenten te linken aan de app.vue :p ) 
-- Ik heb geleerd dat je in een component een template hebt waar je eerst nog een div in moet z
+- Ik heb geleerd dat je in een component een template hebt waar je eerst nog een div in moet zetten voordat je html kan schrijven.
+
+#### Wat ging moeilijk?
+- Ik probeerde mijn query in mijn component te zetten en dat werkt nog niet. Hier wil ik morgen mee aan de slag. 
+- Ik wil nog een betere query schrijven maar ik moet me hier ook niet te erg op focussen maar ik heb het gevoel dat het later problemen zal opleveren. 
+
+## Vrijdag 17/10/19
+#### Wat waren mijn stappen vandaag?
+- Ik heb een poging gedaan om een nieuwe query te schrijven maar door wifi heb ik dit even laten zitten. 
+- Ik heb mijn wiki aangepast. Ik heb nu duidelijker omschreven wat ik heb gedaan en wat mij verder heeft geholpen. 
+- Ik heb mijn Github goed gelinkt. Eerst had ik alles handmatig erin gezet en dit is natuurlijk niet de bedoeling. Na wat prutsen is het mij gelukt om alles op Github te zetten via de desktop van Github. 
+- Ik had ook vandaag een gesprek met Laurens en hij vertelde mij dat ik die query even moet laten omdat het niet beoordeelt word, dat ga ik dus ook doen. 
+
+#### Wat ging goed?
+- Ik begrijp nu dat je in je script ook een export default moet hebben met daarin data en mounted. In mounted kan ik mijn query zetten. 
+- Mijn project is nu goed gelinkt via Github. 
+
+#### Wat ging niet goed?
+- Ik wil nu dat ik mijn gegevens kan zien op mijn html. Dat werkt nog niet. Het staat wel in mijn console dus het is er wel. 
