@@ -11,11 +11,14 @@
 - Mijn probleem was nu dat ik geen resultaten uit mijn query kwamen. Ik ging testen of het lag aan mijn query door het in sparql te runnen en in de codepen https://codepen.io/Razpudding/pen/LKMbwZ?editors=1111 Hier kreeg ik wel resultaten dus het lag aan was anders. Ik testte het ook met de query van Kim en dit gaf ook resultaat in mijn console. Laurens dacht dat het lag aan het feit dat ik 2 componenten had die prima samen gevoegd konden worden. Ik had namelijk de query en html code gescheiden van elkaar. Dit loste niet mijn probleem op maar het is voor mij nu wel duidelijker hoe de code werkt. 
 Uiteindelijk heeft Wessel mij heel goed geholpen en lag het aan de this in mijn fetch. De oplossing die werkte was een var aanmaken met this erin. 
 - Toen liep ik tegen het volgende probleem aan en dat was dat mijn opgehaalde titels niet in een article, h2 kwamen te staan. Laurens had al snel het antwoord voor dit probleem en dat was dat ik in mijn query niks doe met een title. Toen ik placeName er in zette deed alles het wel. 
+- Ik heb verder ook nog even bedacht hoe ik een nieuwe sparql wil gaan schrijven. Mij probleem is nu dat ik heb gefilterd op “sieraad” waardoor alle titels dan ook echt “sieraad” zijn. Dit wil ik niet. Ik had op papier geschetst en bedacht wat ik wil ophalen en uit mijn hoofd mogelijke oplossingen daarvoor bedacht. Zo wil ik alle sieraden, en wat daaronder valt, ophalen met als filter dat ze uit het continent Afrika moeten komen. 
 
 #### Wat ging goed?
 - Foutmelding opgelost. Ik heb weer resultaten uit mijn query
 - Ik heb nu op mijn html een lijst van plaatsnamen (deze moet ik omzetten naar titels en foto's)
+- Het schrijven en bedenken voor andere oplossingen voor mijn sparql probleem gingen best goed.
 
 #### Wat ging moeilijk?
 - Wessel, ik en uiteindelijk ook Laurens hebben lang gekeken naar wat het probleem was. Uiteindelijk was het dus de this. 
-- Ook iets wat niet goed ging tussen door was dat ik mijn endpoint verkeerd had gelinkt. Dit doet het nu wel. 
+- Ook iets wat niet goed ging tussen door was dat ik mijn endpoint verkeerd had gelinkt. Dit doet het nu wel.
+- Ik vermoed dat het schrijven van mijn sparql nog wel lastig gaat worden maar ik heb nu wel al beter inzicht hoe en waar ik moet beginnen en wat ik ongeveer nodig heb.  
