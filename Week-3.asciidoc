@@ -24,3 +24,18 @@ Uiteindelijk heeft Wessel mij heel goed geholpen en lag het aan de this in mijn 
 - Wessel, ik en uiteindelijk ook Laurens hebben lang gekeken naar wat het probleem was. Uiteindelijk was het dus de this. 
 - Ook iets wat niet goed ging tussen door was dat ik mijn endpoint verkeerd had gelinkt. Dit doet het nu wel.
 - Ik vermoed dat het schrijven van mijn sparql nog wel lastig gaat worden maar ik heb nu wel al beter inzicht hoe en waar ik moet beginnen en wat ik ongeveer nodig heb.  
+
+## Dinsdag 29/10/19
+#### Wat waren mijn stappen vandaag?
+- Vandaag heb ik aan mijn README gezeten. Ik ben begonnen in Word omdat het internet het niet goed deed. Ik wil thuis dit in mijn README op Github zetten. Er zijn nog een paar dingen die ik moet invullen in mijn README maar dat komt aan het einde van het project als ik alles bijna af heb. 
+- Ik heb verder gewerkt aan mijn Wiki. Ik heb beschreven wat ik gister en vandaag heb gedaan en ik heb het nu in weken opgedeeld i.p.v. 1 grote pagina met alle dagen. 
+- Kim en ik hebben elkaar feedback gegeven. Ik kreeg goede, bruikbare feedback terug. Dit hebben we van elkaar niet in de issues kunnen zetten vanwege internet dus dit moet ik nog even doen. 
+
+#### Wat ging goed?
+- Het maken van een README ging goed. Chris had in Slack een goede link gedeeld over wat je allemaal in je README kan zetten (https://www.makeareadme.com) en had Laurens nog 2 README’S van ouderejaars gestuurd (https://github.com/daoneandonly/web-app-from-scratch-18-19 + https://github.com/BasPieren/web-app-from-scratch-18-19)
+- Ik ben al best ver met het schrijven van mijn README, wat ik echt wel heel fijn vind. Ik moet nog een paar dingen aanvullen maar dat wil ik donderdag doen als mijn project (bijna) klaar is. 
+
+#### Wat ging moeilijk?
+- Ik had veel last van het internetprobleem waardoor ik een aantal taken niet heb kunnen doen. Zo wilde ik mijn README gelijk in Github schrijven maar liet internet dat niet toe. Ook ben ik meerdere malen mijn teksten kwijtgeraakt van wiki omdat ik het wilde opslaan maar dat niet lukte waardoor mijn nieuwe teksten weg waren. Ik wil vanavond deze problemen oplossen, thuis waar ik wel wifi heb. 
+- Ik wilde nog een nieuwe query schrijven maar omdat ik te veel bezig was met teksten fixen van mijn wiki heb ik hier geen tijd meer voor gehad. 
+ 
