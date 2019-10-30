@@ -40,3 +40,6 @@ Uiteindelijk heeft Wessel mij heel goed geholpen en lag het aan de this in mijn 
 - Ik had veel last van het internetprobleem waardoor ik een aantal taken niet heb kunnen doen. Zo wilde ik mijn README gelijk in Github schrijven maar liet internet dat niet toe. Ook ben ik meerdere malen mijn teksten kwijtgeraakt van wiki omdat ik het wilde opslaan maar dat niet lukte waardoor mijn nieuwe teksten weg waren. Ik wil vanavond deze problemen oplossen, thuis waar ik wel wifi heb. 
 - Ik wilde nog een nieuwe query schrijven maar omdat ik te veel bezig was met teksten fixen van mijn wiki heb ik hier geen tijd meer voor gehad. 
  
+
+- https://vuejs.org/v2/guide/routing.html
+- https://github.com/chrisvfritz/vue-2.0-simple-routing-example/tree/master/src
