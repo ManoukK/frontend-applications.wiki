@@ -32,3 +32,11 @@ Omdat Vue voor veel verschillende opties een oplossing kan zijn is het een fijne
 -	Je hebt kennis nodig van javascript maar dat is natuurlijk wel logisch. Dit is niet vereist maar je werkt er dan wel makkelijker in. 
 -	Sommige termen zijn anders in Vue dan in javascript, dit is voor mij wel verwarrend maar misschien voor mensen met meer ervaring in javascript niet. 
 -	Omdat Vue dicht bij de html en css staan en het veel mogelijkheden biedt kan je als developer snel verleid raken om hier mee aan de slag te gaan, ook als het niet nodig zou zijn. 
+
+## Wat heb ik geleerd
+Ik heb geleerd om met een framework te werken. 3 weken geleden wist ik nog niet eens wat een framework was laat staan hoe je het gebruikt. Maar door in stapjes te denken is het mij toch gelukt. Ik vond het heel fijn dat ik veel had aan wat er op internet stond en mijn Vue team heeft mij ook veel geholpen. 
+
+Ik weet nu hoe een framework werkt en hoe het in elkaar zit. Per framework zal het wel iets anders zijn maar doordat ik nu met de basis hebt gewerkt zal het denk ik niet gek veel anders zijn. Waar ik ook veel aan heb gehad waren de gastcolleges over frameworks. Ik vond het fijn om te zien hoe het in de praktijk wordt gebruikt en kreeg hierdoor ook een veel beter beeld van wat je er nog meer mee kan doen. Tijdens een van de gastcolleges vertelde ze hoe frameworks waren ontstaan en hoe dat is door ontwikkeld. Dit vond ik ook echt interessant. Vooral omdat je dan eigenlijk ziet dat elke framework weer zijn eigen fouten en problemen heeft en de volgende framework dat weer probeert op te lossen. 
+
+Ik ben heel blij dat ik met een framework heb gewerkt deze 2/3 weken. Hierdoor sta ik zekerder in mijn schoenen en hoef ik niet bang te zijn als ik het voorbij zie komen in vacatures. 
+
