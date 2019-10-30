@@ -38,5 +38,5 @@ Ik heb geleerd om met een framework te werken. 3 weken geleden wist ik nog niet 
 
 Ik weet nu hoe een framework werkt en hoe het in elkaar zit. Per framework zal het wel iets anders zijn maar doordat ik nu met de basis hebt gewerkt zal het denk ik niet gek veel anders zijn. Waar ik ook veel aan heb gehad waren de gastcolleges over frameworks. Ik vond het fijn om te zien hoe het in de praktijk wordt gebruikt en kreeg hierdoor ook een veel beter beeld van wat je er nog meer mee kan doen. Tijdens een van de gastcolleges vertelde ze hoe frameworks waren ontstaan en hoe dat is door ontwikkeld. Dit vond ik ook echt interessant. Vooral omdat je dan eigenlijk ziet dat elke framework weer zijn eigen fouten en problemen heeft en de volgende framework dat weer probeert op te lossen. 
 
-Ik ben heel blij dat ik met een framework heb gewerkt deze 2/3 weken. Hierdoor sta ik zekerder in mijn schoenen en hoef ik niet bang te zijn als ik het voorbij zie komen in vacatures. 
+Ik ben heel blij dat ik met een framework heb gewerkt deze 2/3 weken. Ik heb zeker nog niet alles geleerd over Vue/frameworks in deze weken maar hierdoor sta ik zekerder in mijn schoenen en hoef ik niet bang te zijn als ik het voorbij zie komen in vacatures. 
 
