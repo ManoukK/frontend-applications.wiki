@@ -1,13 +1,3 @@
-## Dag dd/10/19
-#### Wat waren mijn stappen vandaag?
-(stappen die ik heb gevolgd, filmpjes die ik heb gekeken, artikelen die ik heb gelezen)
-
-#### Wat ging goed?
-(lijstje wat lukte)
-
-#### Wat ging moeilijk?
-(lijstje wat niet lukte)
-
 ## Maandag 28/10/19
 #### Wat waren mijn stappen vandaag?
 - Mijn probleem was nu dat ik geen resultaten uit mijn query kwamen. Ik ging testen of het lag aan mijn query door het in sparql te runnen en in de codepen https://codepen.io/Razpudding/pen/LKMbwZ?editors=1111 Hier kreeg ik wel resultaten dus het lag aan was anders. Ik testte het ook met de query van Kim en dit gaf ook resultaat in mijn console. Laurens dacht dat het lag aan het feit dat ik 2 componenten had die prima samen gevoegd konden worden. Ik had namelijk de query en html code gescheiden van elkaar. Dit loste niet mijn probleem op maar het is voor mij nu wel duidelijker hoe de code werkt. 
