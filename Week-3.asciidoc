@@ -60,6 +60,7 @@ Uiteindelijk heeft Wessel mij heel goed geholpen en lag het aan de this in mijn 
 ## Donderdag 31/10/19
 #### Wat waren mijn stappen vandaag?
 Vandaag was het de laatste dag om bezig te zijn met het project dus ik heb veel tot bijna alles kunnen afronden.
+
 - Ik heb mijn README helemaal geschreven. Ook heb ik foto's toe kunnen voegen via deze site: https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki
 - Het is gelukt om in mijn site te kunnen navigeren dankzij Kim. 
 - Ik heb was styling toegevoegd. Dit is nog niet optimaal maar het is iets.
